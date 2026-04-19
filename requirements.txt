@@ -1,0 +1,14 @@
+# Data Processing & Analysis
+pandas
+numpy
+scipy
+
+# Machine Learning & Modeling
+scikit-learn
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Notebook Environment
+notebook
